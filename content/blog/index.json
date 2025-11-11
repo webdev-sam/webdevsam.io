@@ -1,0 +1,56 @@
+[
+  {
+    "filename": "2025-10-26-hello-world.md",
+    "title": "Hello World: My First Blog Post",
+    "date": "2025-10-26",
+    "summary": "Kickstarting the new blog with a simple hello world post.",
+    "cover": "/assets/images/hello-world.png",
+    "tags": [],
+    "readingTime": "2 min read"
+  },
+  {
+    "filename": "2025-02-28-future-of-webdev.md",
+    "title": "The Future of Web Development",
+    "date": "2025-02-28",
+    "summary": "Exploring emerging trends in web development including AI integration, edge computing, and the evolution of JavaScript frameworks in 2025 and beyond.",
+    "cover": "/assets/images/future-webdev.jpg",
+    "tags": ["Trends", "AI"],
+    "readingTime": "7 min read"
+  },
+  {
+    "filename": "2025-02-20-mastering-typescript.md",
+    "title": "Mastering TypeScript Patterns",
+    "date": "2025-02-20",
+    "summary": "Advanced TypeScript patterns and techniques to write more maintainable and type-safe code in your React applications with practical examples.",
+    "cover": "/assets/images/mastering-typescript.jpg",
+    "tags": ["TypeScript", "React"],
+    "readingTime": "6 min read"
+  },
+  {
+    "filename": "2025-02-12-css-grid-vs-flexbox.md",
+    "title": "CSS Grid vs Flexbox: When to Use Each",
+    "date": "2025-02-12",
+    "summary": "Understanding when to use CSS Grid and when to use Flexbox for optimal layout solutions in modern web design with real-world examples.",
+    "cover": "/assets/images/css-grid-flexbox.jpg",
+    "tags": ["CSS", "Layout"],
+    "readingTime": "4 min read"
+  },
+  {
+    "filename": "2025-02-05-react-server-components.md",
+    "title": "React Server Components Deep Dive",
+    "date": "2025-02-05",
+    "summary": "A comprehensive look into React Server Components and how they're fundamentally changing the way we build React applications.",
+    "cover": "/assets/images/react-server-components.jpg",
+    "tags": ["React", "RSC"],
+    "readingTime": "8 min read"
+  },
+  {
+    "filename": "2025-01-30-web-performance-guide.md",
+    "title": "Web Performance Optimization Guide",
+    "date": "2025-01-30",
+    "summary": "Practical tips and techniques for improving web performance, from image optimization to code splitting and lazy loading strategies.",
+    "cover": "/assets/images/web-performance.jpg",
+    "tags": ["Performance", "Optimization"],
+    "readingTime": "6 min read"
+  }
+]

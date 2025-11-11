@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>Sam - Web Developer | Modern Web Design & Development | webdevsam.io</title>
+  <meta name="title" content="Sam - Web Developer | Modern Web Design & Development | webdevsam.io">
+  <meta name="description" content="Professional web developer specializing in Vue.js, Alpine.js, React, and modern web technologies. Creating exceptional digital experiences with cutting-edge design and development. View my portfolio of 6+ live projects.">
+  <meta name="keywords" content="web developer, web designer, Vue.js developer, Alpine.js, React developer, frontend developer, UI/UX designer, portfolio, web development services, JavaScript developer, responsive web design, Sam web developer">
+  <meta name="author" content="Sam">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://webdevsam.io/">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://webdevsam.io/">
+  <meta property="og:title" content="Sam - Web Developer | Modern Web Design & Development">
+  <meta property="og:description" content="Professional web developer specializing in Vue.js, Alpine.js, React, and modern web technologies. Creating exceptional digital experiences with cutting-edge design and development.">
+  <meta property="og:image" content="https://webdevsam.io/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="webdevsam.io">
+  <meta property="og:locale" content="en_US">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://webdevsam.io/">
+  <meta name="twitter:title" content="Sam - Web Developer | Modern Web Design & Development">
+  <meta name="twitter:description" content="Professional web developer specializing in Vue.js, Alpine.js, React, and modern web technologies. Creating exceptional digital experiences.">
+  <meta name="twitter:image" content="https://webdevsam.io/assets/images/og-image.jpg">
+  <meta name="twitter:creator" content="@webdevsam">
+  
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#000000">
+  
+  <!-- Structured Data (JSON-LD) for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sam",
+    "url": "https://webdevsam.io",
+    "image": "https://webdevsam.io/assets/images/logo.png",
+    "jobTitle": "Web Developer",
+    "description": "Professional web developer specializing in Vue.js, Alpine.js, React, and modern web technologies",
+    "knowsAbout": ["Web Development", "Vue.js", "Alpine.js", "React", "JavaScript", "UI/UX Design", "Frontend Development", "Responsive Design"],
+    "sameAs": [
+      "https://github.com/webdevsam",
+      "https://linkedin.com/in/webdevsam",
+      "https://twitter.com/webdevsam"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "webdevsam.io"
+    }
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "webdevsam.io",
+    "url": "https://webdevsam.io",
+    "description": "Professional web development portfolio and services",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://webdevsam.io/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "webdevsam.io - Web Development Services",
+    "image": "https://webdevsam.io/assets/images/logo.png",
+    "url": "https://webdevsam.io",
+    "telephone": "",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    "sameAs": [
+      "https://github.com/webdevsam",
+      "https://linkedin.com/in/webdevsam"
+    ]
+  }
+  </script>
+  
+  <!-- Preconnect to external domains for performance -->
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- TEMPORARILY DISABLED: Blog-related scripts
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="assets/js/blog.js"></script>
+  -->
+  <!-- i18n Internationalization -->
+  <script src="assets/js/i18n.js"></script>
+  <!-- SEO Helper for SPA -->
+  <script src="assets/js/seo-helper.js"></script>
+  <!-- Alpine.js -->
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  
+  <!-- Dynamic Meta Tags Update Script for SPA -->
+  <script>
+    // Update meta tags dynamically when route changes
+    document.addEventListener('alpine:init', () => {
+      Alpine.effect(() => {
+        const route = Alpine.store('router')?.currentRoute || '/';
+        updateMetaTags(route);
+      });
+    });
+    
+    function updateMetaTags(route) {
+      const metaData = {
+        '/': {
+          title: 'Sam - Web Developer | Modern Web Design & Development | webdevsam.io',
+          description: 'Professional web developer specializing in Vue.js, Alpine.js, React, and modern web technologies. Creating exceptional digital experiences with cutting-edge design and development.',
+          canonical: 'https://webdevsam.io/'
+        },
+        '/work': {
+          title: 'My Work & Portfolio | Sam - Web Developer | webdevsam.io',
+          description: 'Explore my portfolio of 6+ live projects including Nexsation, AckPrestigeDrive, RevenueBoost, 360io CRM, Nexsourcing, and Nexdoro. Professional web development showcasing modern design and functionality.',
+          canonical: 'https://webdevsam.io/work'
+        },
+        '/services': {
+          title: 'Web Development Services | Sam - Web Developer | webdevsam.io',
+          description: 'Professional web development services including custom website development, UI/UX design, frontend development, and modern web applications. Expert in Vue.js, React, and Alpine.js.',
+          canonical: 'https://webdevsam.io/services'
+        },
+        '/contact': {
+          title: 'Contact Me | Sam - Web Developer | webdevsam.io',
+          description: 'Get in touch for web development projects and collaborations. Available for freelance work and consulting. Let\'s create something amazing together.',
+          canonical: 'https://webdevsam.io/contact'
+        },
+        '/blog': {
+          title: 'Blog | Sam - Web Developer | webdevsam.io',
+          description: 'Web development insights, tutorials, and thoughts on modern web technologies, design patterns, and best practices.',
+          canonical: 'https://webdevsam.io/blog'
+        }
+      };
+      
+      const data = metaData[route] || metaData['/'];
+      
+      // Update title
+      document.title = data.title;
+      
+      // Update meta description
+      let metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', data.description);
+      
+      // Update OG tags
+      let ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute('content', data.title);
+      
+      let ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute('content', data.description);
+      
+      let ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute('content', data.canonical);
+      
+      // Update Twitter tags
+      let twitterTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twitterTitle) twitterTitle.setAttribute('content', data.title);
+      
+      let twitterDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twitterDesc) twitterDesc.setAttribute('content', data.description);
+      
+      let twitterUrl = document.querySelector('meta[name="twitter:url"]');
+      if (twitterUrl) twitterUrl.setAttribute('content', data.canonical);
+      
+      // Update canonical link
+      let canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) {
+        canonical.setAttribute('href', data.canonical);
+      } else {
+        canonical = document.createElement('link');
+        canonical.setAttribute('rel', 'canonical');
+        canonical.setAttribute('href', data.canonical);
+        document.head.appendChild(canonical);
+      }
+    }
+  </script>
+</head>
+<body x-data>
+  <!-- Router Top Loading Bar -->
+  <div x-show="$store.router.loading" class="router-loading-bar" x-transition.opacity></div>
+  <!-- Animated background -->
+  <div class="gradient-bg"></div>
+  <div class="grid-pattern"></div>
+  
+  <!-- Navbar Component -->
+<nav class="navbar fixed top-4 left-1/2 -translate-x-1/2 z-50 animate-fade-in max-w-fit mx-auto">
+  <div class="relative" x-data="{ open: false }">
+    <div class="flex items-center gap-2 px-3 py-3 rounded-full bg-black/40 backdrop-blur-md shadow-xl max-w-fit mx-auto">
+      <img src="assets/images/logo.png" alt="Logo" class="h-8 w-8 mr-2 rounded-full border border-white/10 bg-white/10 object-contain" />
+      <!-- Hamburger button for mobile -->
+      <button @click="open = !open" class="md:hidden ml-auto flex items-center px-2 py-2 rounded-full focus:outline-none focus:ring-1 focus:ring-white/20" aria-label="Open navigation">
+        <svg class="h-6 w-6 text-white" x-show="!open" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8h16M4 16h16"/></svg>
+        <svg class="h-6 w-6 text-white" x-show="open" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <!-- Nav links -->
+      <div class="hidden md:flex items-center gap-2 flex-1">
+        <a href="/" @click.prevent="$store.router.navigate('/')" 
+           class="nav-link px-4 py-2 rounded-full text-sm font-medium text-gray-400"
+           :class="{ 'active bg-white/10 text-white': $store.router.currentRoute === '/' }">
+          <span x-text="$store.i18n.t('nav.home')"></span>
+        </a>
+        <a href="/work" @click.prevent="$store.router.navigate('/work')" 
+           class="nav-link px-4 py-2 rounded-full text-sm font-medium text-gray-400"
+           :class="{ 'active bg-white/10 text-white': $store.router.currentRoute === '/work' }">
+          <span x-text="$store.i18n.t('nav.work')"></span>
+        </a>
+        <!-- TEMPORARILY DISABLED: Blog
+        <a href="/blog" @click.prevent="$store.router.navigate('/blog')" 
+           class="nav-link px-4 py-2 rounded-full text-sm font-medium text-gray-400"
+           :class="{ 'active bg-white/10 text-white': $store.router.currentRoute === '/blog' }">
+          Blog
+        </a>
+        -->
+        <a href="/services" @click.prevent="$store.router.navigate('/services')" 
+           class="nav-link px-4 py-2 rounded-full text-sm font-medium text-gray-400"
+           :class="{ 'active bg-white/10 text-white': $store.router.currentRoute === '/services' }">
+          <span x-text="$store.i18n.t('nav.services')"></span>
+        </a>
+        <a href="/contact" @click.prevent="$store.router.navigate('/contact')" 
+           class="nav-link px-4 py-2 rounded-full text-sm font-medium bg-white/10 text-white"
+           :class="{ 'active': $store.router.currentRoute === '/contact' }">
+          <span x-text="$store.i18n.t('nav.contact')"></span>
+        </a>
+      </div>
+    </div>
+    <!-- Mobile nav -->
+    <div class="md:hidden absolute left-0 right-0 mt-2 z-40 backdrop-blur-md" x-show="open" x-transition>
+      <div class="flex flex-col gap-1 bg-black/90 border border-white/10 rounded-2xl py-4 px-6 shadow-lg">
+        <a href="/" @click.prevent="$store.router.navigate('/'); open = false" class="nav-link mt-1 py-2 px-3 rounded-lg text-base text-gray-200 hover:bg-white/10" :class="{ 'bg-white/10 text-white': $store.router.currentRoute === '/' }" x-text="$store.i18n.t('nav.home')"></a>
+        <a href="/work" @click.prevent="$store.router.navigate('/work'); open = false" class="nav-link py-2 px-3 rounded-lg text-base text-gray-200 hover:bg-white/10" :class="{ 'bg-white/10 text-white': $store.router.currentRoute === '/work' }" x-text="$store.i18n.t('nav.work')"></a>
+        <!-- TEMPORARILY DISABLED: Blog
+        <a href="/blog" @click.prevent="$store.router.navigate('/blog'); open = false" class="nav-link py-2 px-3 rounded-lg text-base text-gray-200 hover:bg-white/10" :class="{ 'bg-white/10 text-white': $store.router.currentRoute === '/blog' }">Blog</a>
+        -->
+        <a href="/services" @click.prevent="$store.router.navigate('/services'); open = false" class="nav-link py-2 px-3 rounded-lg text-base text-gray-200 hover:bg-white/10" :class="{ 'bg-white/10 text-white': $store.router.currentRoute === '/services' }" x-text="$store.i18n.t('nav.services')"></a>
+        <a href="/contact" @click.prevent="$store.router.navigate('/contact'); open = false" class="nav-link mb-1 py-2 px-3 rounded-lg text-base text-gray-200 hover:bg-white/10" :class="{ 'bg-white/10 text-white': $store.router.currentRoute === '/contact' }" x-text="$store.i18n.t('nav.contact')"></a>
+      </div>
+    </div>
+  </div>
+</nav>
+  
+  <!-- Dynamic Content Area -->
+  <div id="app-content" x-show="!$store.router.loading"></div>
+  
+  <!-- Loading indicator -->
+  <div x-show="$store.router.loading" class="fixed inset-0 z-50 flex items-center justify-center">
+    <div class="text-center">
+      <div class="inline-block h-12 w-12 animate-spin rounded-full border-4 border-solid border-white border-r-transparent"></div>
+      <p class="mt-4 text-white">Loading...</p>
+    </div>
+  </div>
+  
+  <!-- Router and App Scripts -->
+  <script src="assets/js/router.js"></script>
+  
+</body>
+</html>

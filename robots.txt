@@ -1,0 +1,15 @@
+# robots.txt for webdevsam.io
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /pages/
+
+# Disallow admin or private areas (if any in future)
+Disallow: /private/
+Disallow: /*.zip$
+
+# Sitemap location
+Sitemap: https://webdevsam.io/sitemap.xml
+
+# Crawl-delay (optional, helps prevent server overload)
+Crawl-delay: 1
